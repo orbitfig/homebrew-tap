@@ -2,8 +2,8 @@
 # The sha256 is the digest of the notarized DMG served at dl.orbitfig.com, computed from the download.
 # zap leaves ~/Library/Application Support/GenogramDeck alone: the families a person has drawn are in it.
 cask "genogramdeck" do
-  version "1.0.1"
-  sha256 "6abc613c2dcf09de8184088aaf176d2acb46e362b82f133d919bf100babba90d"
+  version "1.0.2"
+  sha256 "17c12a41ef3ffdf265c0525f2402896a9340b73f9bb16d9fd1ae2a43a35a917d"
 
   url "https://dl.orbitfig.com/genogramdeck/GenogramDeck-#{version}.dmg"
   name "GenogramDeck"
